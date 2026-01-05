@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind CSS Basics</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6 space-y-12">
+
+  <!-- 1. Button Styling -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">1. Button Styling</h2>
+    <button class="px-6 py-2 rounded bg-gray-200 hover:bg-gray-300 active:bg-gray-400 transition">
+      Click Me
+    </button>
+  </section>
+
+  <!-- 2. Image with Hover Effect -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">2. Image Hover Effect</h2>
+    <div class="w-64 overflow-hidden rounded shadow-lg">
+      <img src="https://via.placeholder.com/300"
+           class="transform hover:scale-105 transition duration-300" />
+    </div>
+  </section>
+
+  <!-- 3. Responsive Text -->
+  <section>
+    <h2 class="text-xl md:text-3xl lg:text-5xl font-bold
+               bg-gradient-to-r from-blue-500 to-purple-500
+               text-transparent bg-clip-text">
+      Responsive Gradient Heading
+    </h2>
+  </section>
+
+  <!-- 4. List Styling -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">4. List Styling</h2>
+    <ul class="list-disc list-inside pl-5 space-y-2">
+      <li class="hover:text-blue-600">Item One</li>
+      <li class="hover:text-blue-600">Item Two</li>
+      <li class="hover:text-blue-600">Item Three</li>
+    </ul>
+  </section>
+
+  <!-- 5. Card Component -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">5. Card Component</h2>
+    <div class="bg-white rounded shadow-lg w-72 p-4">
+      <img src="https://via.placeholder.com/300" class="rounded mb-3" />
+      <h3 class="text-xl font-semibold">Card Title</h3>
+      <p class="text-gray-600 mb-3">This is a simple card description.</p>
+      <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
+        Read More
+      </button>
+    </div>
+  </section>
+
+  <!-- 6. Table Styling -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">6. Table Styling</h2>
+    <table class="border border-gray-300 w-full">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="border p-2">Name</th>
+          <th class="border p-2">Age</th>
+          <th class="border p-2">City</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="hover:bg-gray-100">
+          <td class="border p-2">A</td>
+          <td class="border p-2">20</td>
+          <td class="border p-2">Hyderabad</td>
+        </tr>
+        <tr class="bg-gray-50 hover:bg-gray-100">
+          <td class="border p-2">B</td>
+          <td class="border p-2">21</td>
+          <td class="border p-2">Delhi</td>
+        </tr>
+        <tr class="hover:bg-gray-100">
+          <td class="border p-2">C</td>
+          <td class="border p-2">22</td>
+          <td class="border p-2">Mumbai</td>
+        </tr>
+        <tr class="bg-gray-50 hover:bg-gray-100">
+          <td class="border p-2">D</td>
+          <td class="border p-2">23</td>
+          <td class="border p-2">Chennai</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 7. Input Form -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">7. Input Form</h2>
+    <form class="bg-white p-6 rounded shadow-md w-80 space-y-4">
+      <input type="text" placeholder="Name"
+        class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+      <input type="email" placeholder="Email"
+        class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+      <input type="password" placeholder="Password"
+        class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+      <button class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 w-full">
+        Submit
+      </button>
+    </form>
+  </section>
+
+  <!-- 8. Navigation Bar -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">8. Navigation Bar</h2>
+    <nav class="bg-white shadow p-4 flex flex-col md:flex-row md:space-x-6">
+      <a href="#" class="hover:text-blue-600">Home</a>
+      <a href="#" class="hover:text-blue-600">About</a>
+      <a href="#" class="hover:text-blue-600">Contact</a>
+    </nav>
+  </section>
+
+  <!-- 9. Responsive Grid Layout -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">9. Responsive Grid</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-4 shadow rounded">Card 1</div>
+      <div class="bg-white p-4 shadow rounded">Card 2</div>
+      <div class="bg-white p-4 shadow rounded">Card 3</div>
+      <div class="bg-white p-4 shadow rounded">Card 4</div>
+      <div class="bg-white p-4 shadow rounded">Card 5</div>
+      <div class="bg-white p-4 shadow rounded">Card 6</div>
+    </div>
+  </section>
+
+  <!-- 10. Mini Responsive Page -->
+  <section class="space-y-6">
+    <nav class="bg-blue-500 text-white p-4 flex justify-between">
+      <span class="font-bold">MySite</span>
+      <div class="space-x-4 hidden md:block">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </div>
+    </nav>
+
+    <div class="text-center">
+      <h2 class="text-3xl font-bold">Hero Section</h2>
+      <img src="https://via.placeholder.com/400" class="mx-auto mt-4 rounded">
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 rounded shadow">Feature 1</div>
+      <div class="bg-white p-4 rounded shadow">Feature 2</div>
+      <div class="bg-white p-4 rounded shadow">Feature 3</div>
+    </div>
+  </section>
+
+</body>
+</html>
